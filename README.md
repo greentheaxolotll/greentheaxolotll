@@ -1,4 +1,11 @@
-## Hi there 👋
+## Get to know me! 👋
+I am Jake, some things I'm interested in are computers, music, and video games.
+
+## Languages:
+
+<p align="left"> 
+  <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/ > </a>
+  <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a>
 
 <!--
 **greentheaxolotll/greentheaxolotll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
